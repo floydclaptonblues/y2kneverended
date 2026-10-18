@@ -1,0 +1,4 @@
+SATCOM Flight Lab project presentation and saved reference data.
+Styles and signal component chart adapted from satcom_flight_lab_ui_002; map projection, palette and playback presentation adapted from satcom_flight_lab_desktop_001/map_view.py.
+No third-party map tiles, coastlines, fonts or external assets are included. The source application already used a gridded equirectangular background marked coastline unavailable.
+Original scientific dataset identities and hashes are recorded in the private handoff/SOURCE_LINKS.json. No separate license or attribution notice was found in the inspected Flight Lab presentation files; this export does not assert a new license for underlying research.

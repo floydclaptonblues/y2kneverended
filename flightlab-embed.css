@@ -1,0 +1,15 @@
+/* Scoped host styles only. The exported FlightLab styles remain inside its iframe. */
+.tabs[data-flightlab-tabs]{height:auto;min-height:25px;flex-wrap:wrap;row-gap:4px;padding-top:2px}
+#tab-flightlab{min-width:0;scroll-margin-top:12px}
+#tab-flightlab .flightlab-intro{padding:12px 10px 14px;background:#e8e8e8;border:2px inset #ddd;line-height:1.5}
+#tab-flightlab h2{font-size:18px;line-height:1.3;margin:0 0 8px}
+#tab-flightlab p{margin:6px 0 10px;max-width:100ch;overflow-wrap:anywhere}
+#tab-flightlab .flightlab-scope{font-size:11px;color:#353535;line-height:1.6}
+#tab-flightlab .flightlab-full-size{display:inline-block;text-decoration:none;color:#000;font-weight:700;margin-top:4px}
+#tab-flightlab .flightlab-full-size:focus-visible{outline:2px solid #000080;outline-offset:2px}
+#tab-flightlab .flightlab-frame{display:block;width:100%;height:1000px;background:#f5f8f8}
+#tab-flightlab .flightlab-loading{font-size:11px;min-height:20px;padding:8px 2px;margin:0}
+#tab-flightlab .flightlab-bottom-note{padding:7px 3px}
+.flightlab-overview-link{border-top:1px solid #888;padding-top:8px}
+.flightlab-overview-link a{font-weight:700}
+@media(max-width:700px){#tab-flightlab .flightlab-frame{height:840px}#tab-flightlab h2{font-size:16px}}
