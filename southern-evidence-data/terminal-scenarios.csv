@@ -1,0 +1,5 @@
+scenario,population,arc_offset_min_km,arc_offset_median_km,arc_offset_max_km,union_area_km2,historical_deep_tow_share,share_denominator
+saved_airborne_state,921,-19.556,-12.047,-8.655,,1.000,points
+no_recovery_upper_bound,921,-17.029,-4.064,14.880,,1.000,points
+full_glide_straight_ahead,921,0.853,60.535,127.911,,0.409,points
+full_glide_any_direction,921,-164.143,,145.728,122161.712,0.385,area
